@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programming\\SMTP-\u0441\u0435\u0440\u0432\u0435\u0440\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{291A1AE1-6518-AE47-5069-F4C03FA1B601}|SMTP-\u0441\u0435\u0440\u0432\u0435\u0440\\SMTP-\u0441\u0435\u0440\u0432\u0435\u0440.csproj|d:\\programming\\smtp-\u0441\u0435\u0440\u0432\u0435\u0440\\smtp-\u0441\u0435\u0440\u0432\u0435\u0440\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{291A1AE1-6518-AE47-5069-F4C03FA1B601}|SMTP-\u0441\u0435\u0440\u0432\u0435\u0440\\SMTP-\u0441\u0435\u0440\u0432\u0435\u0440.csproj|solutionrelative:smtp-\u0441\u0435\u0440\u0432\u0435\u0440\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{291A1AE1-6518-AE47-5069-F4C03FA1B601}|SMTP-\u0441\u0435\u0440\u0432\u0435\u0440\\SMTP-\u0441\u0435\u0440\u0432\u0435\u0440.csproj|d:\\programming\\smtp-\u0441\u0435\u0440\u0432\u0435\u0440\\smtp-\u0441\u0435\u0440\u0432\u0435\u0440\\document.pdf||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{291A1AE1-6518-AE47-5069-F4C03FA1B601}|SMTP-\u0441\u0435\u0440\u0432\u0435\u0440\\SMTP-\u0441\u0435\u0440\u0432\u0435\u0440.csproj|solutionrelative:smtp-\u0441\u0435\u0440\u0432\u0435\u0440\\document.pdf||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Programming\\SMTP-\u0441\u0435\u0440\u0432\u0435\u0440\\SMTP-\u0441\u0435\u0440\u0432\u0435\u0440\\Program.cs",
+              "RelativeDocumentMoniker": "SMTP-\u0441\u0435\u0440\u0432\u0435\u0440\\Program.cs",
+              "ToolTip": "D:\\Programming\\SMTP-\u0441\u0435\u0440\u0432\u0435\u0440\\SMTP-\u0441\u0435\u0440\u0432\u0435\u0440\\Program.cs",
+              "RelativeToolTip": "SMTP-\u0441\u0435\u0440\u0432\u0435\u0440\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T14:34:30.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "document.pdf",
+              "DocumentMoniker": "D:\\Programming\\SMTP-\u0441\u0435\u0440\u0432\u0435\u0440\\SMTP-\u0441\u0435\u0440\u0432\u0435\u0440\\document.pdf",
+              "RelativeDocumentMoniker": "SMTP-\u0441\u0435\u0440\u0432\u0435\u0440\\document.pdf",
+              "ToolTip": "D:\\Programming\\SMTP-\u0441\u0435\u0440\u0432\u0435\u0440\\SMTP-\u0441\u0435\u0440\u0432\u0435\u0440\\document.pdf",
+              "RelativeToolTip": "SMTP-\u0441\u0435\u0440\u0432\u0435\u0440\\document.pdf",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-01T14:34:10.081Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

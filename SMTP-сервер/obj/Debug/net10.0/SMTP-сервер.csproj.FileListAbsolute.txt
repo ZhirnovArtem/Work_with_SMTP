@@ -1,0 +1,15 @@
+D:\Programming\SMTP-сервер\SMTP-сервер\bin\Debug\net10.0\SMTP-сервер.exe
+D:\Programming\SMTP-сервер\SMTP-сервер\bin\Debug\net10.0\SMTP-сервер.deps.json
+D:\Programming\SMTP-сервер\SMTP-сервер\bin\Debug\net10.0\SMTP-сервер.runtimeconfig.json
+D:\Programming\SMTP-сервер\SMTP-сервер\bin\Debug\net10.0\SMTP-сервер.dll
+D:\Programming\SMTP-сервер\SMTP-сервер\bin\Debug\net10.0\SMTP-сервер.pdb
+D:\Programming\SMTP-сервер\SMTP-сервер\obj\Debug\net10.0\SMTP-сервер.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming\SMTP-сервер\SMTP-сервер\obj\Debug\net10.0\SMTP-сервер.AssemblyInfoInputs.cache
+D:\Programming\SMTP-сервер\SMTP-сервер\obj\Debug\net10.0\SMTP-сервер.AssemblyInfo.cs
+D:\Programming\SMTP-сервер\SMTP-сервер\obj\Debug\net10.0\SMTP-сервер.csproj.CoreCompileInputs.cache
+D:\Programming\SMTP-сервер\SMTP-сервер\obj\Debug\net10.0\SMTP-сервер.dll
+D:\Programming\SMTP-сервер\SMTP-сервер\obj\Debug\net10.0\refint\SMTP-сервер.dll
+D:\Programming\SMTP-сервер\SMTP-сервер\obj\Debug\net10.0\SMTP-сервер.pdb
+D:\Programming\SMTP-сервер\SMTP-сервер\obj\Debug\net10.0\SMTP-сервер.genruntimeconfig.cache
+D:\Programming\SMTP-сервер\SMTP-сервер\obj\Debug\net10.0\ref\SMTP-сервер.dll
+D:\Programming\SMTP-сервер\SMTP-сервер\obj\Debug\net10.0\SMTP-___.959FDE98.Up2Date
